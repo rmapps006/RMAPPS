@@ -9,7 +9,7 @@
 
 # Rizwan Mahfooz
 
-**Solutions Developer & Architect — Microsoft 365, SharePoint, Power Platform**
+**Microsoft 365 & Power Platform Solution Architect — SharePoint, SPFx, Dataverse, Copilot Studio**
 
 <a href="https://rizwanmahfooz.com"><img src="https://img.shields.io/badge/rizwanmahfooz.com-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
 <a href="https://www.linkedin.com/in/rizwanmahfooz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTIwLjQgMjAuNUgxN3YtNS42YzAtMS4zIDAtMy0xLjktM3MtMiAxLjQtMiAyLjl2NS43SDkuM1Y5aDMuNHYxLjZxLjctMS43IDMuNC0xLjljMy42IDAgNC4yIDIuNCA0LjIgNS41em0tMTUtMTNhMiAyIDAgMSAxIDAtNC4yIDIgMiAwIDAgMSAwIDQuMW0xLjcgMTNIMy42VjlIN3pNMjIuMiAwSDEuOFEuMi4yIDAgMS43djIwLjZxLjIgMS42IDEuOCAxLjdoMjAuNHExLjYtLjIgMS44LTEuN1YxLjdRMjMuOC4xIDIyLjIgMCIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
@@ -25,7 +25,7 @@ I build the systems that businesses actually run on — intranets, document mana
 
 Most of my work sits at the seam where **SharePoint meets the rest of the business**: a farm solution that has to keep working, a Power Platform app that replaces a spreadsheet, an integration that quietly moves data between Dataverse, SQL and Microsoft 365 every night. I work end to end — requirements, architecture, build, packaging, deployment, and the PowerShell that provisions it all.
 
-- Currently building enterprise portals and line-of-business solutions at **TechCube365**, based in **Qatar**
+- Currently building enterprise portals and line-of-business solutions on **Microsoft 365** and **Power Platform**, based in **Qatar**
 - Comfortable across the full stack: **SharePoint Online (SPFx)** and **on-premises (SSOM farm solutions, 2016 / 2019 / SE)**
 - Increasingly focused on **Copilot** and **AI-assisted business process automation**
 
