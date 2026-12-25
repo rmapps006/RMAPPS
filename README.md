@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Segoe+UI&weight=600&size=26&pause=1200&color=0078D4&center=true&vCenter=true&width=680&height=45&lines=Microsoft+365+%2B+SharePoint+Solutions+Developer;Power+Platform+%7C+Azure+%7C+Copilot+%7C+Power+BI;Turning+business+processes+into+shipped+software" alt="Microsoft 365 and SharePoint Solutions Developer" />
+<img src="https://readme-typing-svg.demolab.com/?font=Segoe+UI&weight=600&size=26&pause=1200&color=0078D4&center=true&vCenter=true&width=680&height=45&lines=Microsoft+365+%2B+Power+Platform+Solution+Architect;Power+Platform+%7C+Azure+%7C+Copilot+%7C+Power+BI;Turning+business+processes+into+shipped+software" alt="Microsoft 365 and Power Platform Solution Architect" />
 
 # Rizwan Mahfooz
 
